@@ -40,6 +40,6 @@ public class NeoForgePlatformHelper implements IPlatformHelper {
 
     @Override
     public boolean isPrimaryEnchantItem(ItemStack stack, Holder<Enchantment> enchantment) {
-        return stack.getItem().isPrimaryItemFor(stack, enchantment);
+        return stack.getItem().supportsEnchantment(stack,enchantment);
     }
 }

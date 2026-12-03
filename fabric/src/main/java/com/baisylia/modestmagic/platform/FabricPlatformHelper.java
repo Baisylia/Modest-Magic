@@ -39,6 +39,6 @@ public class FabricPlatformHelper implements IPlatformHelper {
 
     @Override
     public boolean isPrimaryEnchantItem(ItemStack stack, Holder<Enchantment> enchantment) {
-        return stack.is(Items.BOOK) || stack.getItem().canBeEnchantedWith(stack, enchantment, EnchantingContext.PRIMARY);
+        return stack.is(Items.BOOK) || stack.getItem().canBeEnchantedWith(stack, enchantment, EnchantingContext.ACCEPTABLE);
     }
 }
